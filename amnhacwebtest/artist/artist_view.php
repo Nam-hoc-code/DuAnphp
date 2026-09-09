@@ -47,8 +47,11 @@ require_once "dash_board.php";
             align-items: center;
             padding: 0 12px 30px 12px;
             gap: 12px;
+            text-decoration: none;
+            color: #fff;
         }
         
+        .logo-container i { font-size: 32px; color: var(--spotify-green); }
         .logo-container span { font-size: 1.5rem; font-weight: 700; letter-spacing: -1px; }
 
         .nav-group { flex-grow: 1; }
@@ -123,12 +126,10 @@ require_once "dash_board.php";
 <body>
 
 <div class="sidebar">
-    <div class="logo-container">
-        <svg width="32" height="32" viewBox="0 0 167.5 167.5" fill="#1DB954">
-            <path d="M83.7 0C37.5 0 0 37.5 0 83.7c0 46.3 37.5 83.7 83.7 83.7 46.3 0 83.7-37.5 83.7-83.7C167.5 37.5 130 0 83.7 0zm38.4 120.7c-1.5 2.5-4.8 3.3-7.3 1.8-19.1-11.7-43.2-14.3-71.5-7.8-2.9.7-5.7-1.1-6.4-4-.7-2.9 1.1-5.7 4-6.4 31.1-7.1 57.8-4.1 79.4 9.1 2.5 1.5 3.3 4.8 1.8 7.3zm10.2-22.8c-1.9 3.1-5.9 4.1-9 2.2-21.9-13.5-55.2-17.4-81.1-9.5-3.5 1.1-7.1-1-8.2-4.5-1.1-3.5 1-7.1 4.5-8.2 29.5-8.9 66.3-4.6 91.5 10.8 3.2 2 4.1 6.1 2.3 9.2zm.9-23.9C105.3 57.5 61.2 56 35.8 63.7c-4.3 1.3-8.8-1.2-10.1-5.5-1.3-4.3 1.2-8.8 5.5-10.1 30.1-9.1 79-7.4 109.2 10.5 3.9 2.3 5.2 7.3 2.9 11.2s-7.2 5.2-11.1 2.9z"/>
-        </svg>
-        <span>Spotify</span>
-    </div>
+    <a href="artist_view.php" class="logo-container">
+        <i class="fa-brands fa-spotify"></i>
+        <span>Music Platform</span>
+    </a>
 
     <div class="nav-group">
         <a href="artist_view.php" class="nav-link active"><i class="fa-solid fa-house"></i> Trang chủ</a>
