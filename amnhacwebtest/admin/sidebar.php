@@ -125,8 +125,15 @@ $current_page = basename($_SERVER['PHP_SELF']);
         </li>
 
         <li class="nav-item">
+            <a href="../admin/manage_artists.php" class="nav-link <?= $current_page == 'manage_artists.php' ? 'active' : '' ?>">
+                <i class="fas fa-microphone"></i>
+                <span>Quản lý Ca sĩ</span>
+            </a>
+        </li>
+
+        <li class="nav-item">
             <!-- Menu Thêm sự kiện -->
-            <a href="../admin/admin_log.php" class="nav-link" >
+            <a href="../admin/admin_log.php" class="nav-link <?= $current_page == 'admin_log.php' ? 'active' : '' ?>">
                <i class="fa-brands fa-font-awesome"></i>
                 <span>Nhật ký duyệt</span>
             </a>

@@ -1,5 +1,5 @@
 <?php
-require_once '../auth/check_login.php';
+require_once __DIR__ . '/auth/check_login.php';
 
 $page = $_GET['page'] ?? 'home';
 
@@ -19,20 +19,20 @@ if (!in_array($page, $allowPages)) {
 <head>
     <meta charset="UTF-8">
     <title>User</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<?php require_once '../partials/header.php'; ?>
+<?php require_once __DIR__ . '/partials/header.php'; ?>
 
 <div class="main-wrapper">
 
-    <?php require_once '../partials/sidebar.php'; ?>
+    <?php require_once __DIR__ . '/partials/sidebar.php'; ?>
 
     <div class="main-content" id="mainContent">
 
         <?php
-        $file = __DIR__ . '/' . $page . '.php';
+        $file = __DIR__ . '/user/' . $page . '.php';
         require $file;
         ?>
 
@@ -40,7 +40,7 @@ if (!in_array($page, $allowPages)) {
 
 </div>
 
-<?php require_once '../partials/player.php'; ?>
+<?php require_once __DIR__ . '/partials/player.php'; ?>
 
 </body>
 </html>
